@@ -1,0 +1,47 @@
+package dio.Desafio_Design_Patterns.model;
+
+import jakarta.persistence.Entity;
+import jakarta.persistence.Id;
+import jakarta.persistence.Table;
+
+@Entity
+@Table (name = "table_banks")
+public class Banks {
+    private String ispb;
+    private String name;
+    @Id
+    private Integer code;
+    private String fullName;
+
+    public String getIspb() {
+        return ispb;
+    }
+
+    public void setIspb(String ispb) {
+        this.ispb = ispb;
+    }
+
+    public String getName() {
+        return name;
+    }
+
+    public void setName(String name) {
+        this.name = name;
+    }
+
+    public Integer getCode() {
+        return code;
+    }
+
+    public void setCode(Integer code) {
+        this.code = code;
+    }
+
+    public String getFullName() {
+        return fullName;
+    }
+
+    public void setFullName(String fullName) {
+        this.fullName = fullName;
+    }
+}

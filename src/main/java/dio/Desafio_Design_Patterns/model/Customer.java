@@ -22,6 +22,16 @@ public class Customer {
     private String CPF;
     @ManyToOne // um endereço pode estar para múltiplos clientes
     private Address address;
+    @ManyToOne
+    private Banks bank;
+
+    public Banks getBank() {
+        return bank;
+    }
+
+    public void setBank(Banks bank) {
+        this.bank = bank;
+    }
 
     public Long getId() {
         return id;
